@@ -1,65 +1,38 @@
-# Flask
+# Flask merge queue comparison
 
-Flask is a lightweight [WSGI][] web application framework. It is designed
-to make getting started quick and easy, with the ability to scale up to
-complex applications. It began as a simple wrapper around [Werkzeug][]
-and [Jinja][], and has become one of the most popular Python web
-application frameworks.
+Explore [20 open pull requests](https://github.com/MergetAI/flask-queue-demo-v2/pulls) drawn from real contributions to [Pallets Flask](https://github.com/pallets/flask). Each change is backported onto Flask 3.0.3 with its upstream implementation, applicable tests, and documentation. The selection spans multiple upstream releases. The exhibit stays at the start of the experiment.
 
-Flask offers suggestions, but doesn't enforce any dependencies or
-project layout. It is up to the developer to choose the tools and
-libraries they want to use. There are many extensions provided by the
-community that make adding new functionality easy.
+The median public PR changes **132.5 lines** (additions plus deletions). The middle two diffs change 132 and 133 lines. The smallest changes 15 and the largest changes 1,829. GitHub measures each PR against the same starting branch. Where an upstream change depends on an earlier contribution, the public diff includes that prerequisite. The [provenance manifest](demo/upstream-provenance.json) records upstream, incremental, and exhibit sizes separately.
 
-[WSGI]: https://wsgi.readthedocs.io/
-[Werkzeug]: https://werkzeug.palletsprojects.com/
-[Jinja]: https://jinja.palletsprojects.com/
+The public PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tree/main). This documentation branch contains the frozen inputs and the reproduction guide. The native [GitHub comparison](https://github.com/MergetAI/flask-queue-demo-github/pulls?q=is%3Apr+base%3Aupstream-v2) and the independent Merget capture use identical input commits and the same required GitHub Actions job, **Flask tests**. Integration CI and conflict resolution have separate receipts.
 
+## Workload
 
-## Installing
+| Exhibit PR | Upstream Flask change | Additions | Deletions |
+| --- | --- | ---: | ---: |
+| [#1](https://github.com/MergetAI/flask-queue-demo-v2/pull/1/files) | [Provide a configuration option to control automatic option responses](https://github.com/pallets/flask/pull/5496) | 14 | 1 |
+| [#2](https://github.com/MergetAI/flask-queue-demo-v2/pull/2/files) | [add SESSION_COOKIE_PARTITIONED config](https://github.com/pallets/flask/pull/5499) | 34 | 0 |
+| [#3](https://github.com/MergetAI/flask-queue-demo-v2/pull/3/files) | [Add encoding parameter to open resource](https://github.com/pallets/flask/pull/5526) | 81 | 52 |
+| [#4](https://github.com/MergetAI/flask-queue-demo-v2/pull/4/files) | [fix pyright type errors](https://github.com/pallets/flask/pull/5620) | 101 | 69 |
+| [#6](https://github.com/MergetAI/flask-queue-demo-v2/pull/6/files) | [add config and docs for limits](https://github.com/pallets/flask/pull/5626) | 231 | 33 |
+| [#7](https://github.com/MergetAI/flask-queue-demo-v2/pull/7/files) | [fix example and tutorial compatibility and update metadata](https://github.com/pallets/flask/pull/5627) | 21 | 5 |
+| [#8](https://github.com/MergetAI/flask-queue-demo-v2/pull/8/files) | [update env file precedence](https://github.com/pallets/flask/pull/5630) | 90 | 47 |
+| [#9](https://github.com/MergetAI/flask-queue-demo-v2/pull/9/files) | [enable secret key rotation](https://github.com/pallets/flask/pull/5632) | 155 | 75 |
+| [#10](https://github.com/MergetAI/flask-queue-demo-v2/pull/10/files) | [setting `SERVER_NAME` does not restrict routing for both `subdomain_matching` and `host_matching`](https://github.com/pallets/flask/pull/5634) | 98 | 43 |
+| [#11](https://github.com/MergetAI/flask-queue-demo-v2/pull/11/files) | [support call template_filter without parens](https://github.com/pallets/flask/pull/5736) | 410 | 112 |
+| [#12](https://github.com/MergetAI/flask-queue-demo-v2/pull/12/files) | [push preserved contexts in correct order](https://github.com/pallets/flask/pull/5797) | 14 | 23 |
+| [#13](https://github.com/MergetAI/flask-queue-demo-v2/pull/13/files) | [refactor stream_with_context for async views](https://github.com/pallets/flask/pull/5799) | 77 | 55 |
+| [#14](https://github.com/MergetAI/flask-queue-demo-v2/pull/14/files) | [merge app and request context](https://github.com/pallets/flask/pull/5812) | 804 | 1025 |
+| [#15](https://github.com/MergetAI/flask-queue-demo-v2/pull/15/files) | [add `app.query` route decorator](https://github.com/pallets/flask/pull/6133) | 14 | 2 |
+| [#16](https://github.com/MergetAI/flask-queue-demo-v2/pull/16/files) | [configure and check `request.trusted_hosts`](https://github.com/pallets/flask/pull/5637) | 41 | 0 |
+| [#17](https://github.com/MergetAI/flask-queue-demo-v2/pull/17/files) | [document using gevent for async](https://github.com/pallets/flask/pull/5900) | 168 | 142 |
+| [#18](https://github.com/MergetAI/flask-queue-demo-v2/pull/18/files) | [fix provide_automatic_options override](https://github.com/pallets/flask/pull/5917) | 108 | 85 |
+| [#19](https://github.com/MergetAI/flask-queue-demo-v2/pull/19/files) | [Fix `.partition(":")` usage on potential IPv6 addresses](https://github.com/pallets/flask/pull/6096) | 23 | 5 |
+| [#20](https://github.com/MergetAI/flask-queue-demo-v2/pull/20/files) | [Replace the use of private `monkeypatch` fixture API](https://github.com/pallets/flask/pull/6095) | 17 | 34 |
+| [#21](https://github.com/MergetAI/flask-queue-demo-v2/pull/21/files) | [better type checking during deprecation](https://github.com/pallets/flask/pull/5700) | 14 | 13 |
 
-Install and update from [PyPI][] using an installer such as [pip][]:
+## Reproduce the inputs
 
-```
-$ pip install -U Flask
-```
+The [seed release](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/upstream-workload-v2) contains the license, 20 original upstream diffs, the Git bundle, a portable seed script and a patch-only reconstruction path. The [frozen manifest](demo/frozen.json) matches the opening order, branch names, head SHAs and assigned PR numbers across the exhibit and both comparison runs. Each upstream release note that needed backporting is preserved in its own file under `changes/upstream/` to avoid artificial single-line changelog conflicts.
 
-[PyPI]: https://pypi.org/project/Flask/
-[pip]: https://pip.pypa.io/en/stable/getting-started/
-
-
-## A Simple Example
-
-```python
-# save this as app.py
-from flask import Flask
-
-app = Flask(__name__)
-
-@app.route("/")
-def hello():
-    return "Hello, World!"
-```
-
-```
-$ flask run
-  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
-```
-
-
-## Contributing
-
-For guidance on setting up a development environment and how to make a
-contribution to Flask, see the [contributing guidelines][].
-
-[contributing guidelines]: https://github.com/pallets/flask/blob/main/CONTRIBUTING.rst
-
-
-## Donate
-
-The Pallets organization develops and supports Flask and the libraries
-it uses. In order to grow the community of contributors and users, and
-allow the maintainers to devote more time to the projects, [please
-donate today][].
-
-[please donate today]: https://palletsprojects.com/donate
+Flask and its documentation are distributed under the [Pallets Flask license](LICENSE.txt). [Original Flask README](README-Flask.md)
