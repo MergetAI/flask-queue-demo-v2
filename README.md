@@ -40,6 +40,10 @@ Codex was the external operator for the GitHub run. Without an external operator
 
 On the GitHub side, the tokens belong to the external Codex operator. The four responses opened both worktrees, coordinated the repair, inspected the conflicts and submitted both edits for testing. The operator reused a long cached context. Merget’s four saved textual fixes required no new model request. Its separate semantic repair stage is included in the total. Each row counts cached input once and includes reasoning in output. The two systems performed different repair work. [Token breakdown and source receipts](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/repair-model-tokens.json)
 
+## Verify the landed Flask build
+
+The final Merget checkout compiled and produced a source distribution and wheel. In a new Python 3.12 environment, the installed wheel passed 498 core tests and 32 example tests with the benchmark dependency lock. Two optional greenlet tests were skipped. With greenlet installed in another clean environment, all 500 core tests passed. A separate consumer application exercised seven HTTP, context, resource-loading and CLI checks. The public native commit plus the published final-tree patch reproduced the same source distribution and wheel byte-for-byte. [Clean build, tests and runtime evidence](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/clean-flask-build-and-runtime.json)
+
 ## Workload
 
 | Exhibit PR | Upstream Flask change | Additions | Deletions |
