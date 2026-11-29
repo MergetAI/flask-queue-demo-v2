@@ -1,46 +1,38 @@
 # Flask merge queue comparison
 
-Explore [20 open pull requests](https://github.com/MergetAI/flask-queue-demo-v2/pulls) drawn from real contributions to [Pallets Flask](https://github.com/pallets/flask). Each change is backported onto Flask 3.0.3 with its upstream implementation, applicable tests, and documentation. The selection spans multiple upstream releases. The exhibit stays at the start of the experiment.
+Explore 20 open PRs backported from Pallets Flask onto 3.0.3. The exhibit preserves the original heads so you can inspect each change before integration. Both queues received the same commits and used the same required **Flask tests** job. The median exhibit PR changes 132.5 lines.
 
-The median public PR changes **132.5 lines** (additions plus deletions). The middle two diffs change 132 and 133 lines. The smallest changes 15 and the largest changes 1,829. GitHub measures each PR against the same starting branch. Where an upstream change depends on an earlier contribution, the public diff includes that prerequisite. The [provenance manifest](demo/upstream-provenance.json) records upstream, incremental, and exhibit sizes separately.
+[Download the dashboard replay](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/flask-replay-upstream-v2-r7/flask-release.zip) · [View the 20 PRs](https://github.com/MergetAI/flask-queue-demo-v2/pulls) · [Native GitHub queue recording](https://github.com/MergetAI/flask-queue-demo-github/releases/tag/native-upstream-v2)
 
-The public PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tree/main). This documentation branch contains the frozen inputs and the reproduction guide. The native [GitHub comparison](https://github.com/MergetAI/flask-queue-demo-github/pulls?q=is%3Apr+base%3Aupstream-v2) and the independent Merget capture use identical input commits and the same required GitHub Actions job, **Flask tests**. Integration CI and conflict resolution have separate receipts. The [completed native run and recording](https://github.com/MergetAI/flask-queue-demo-github/releases/tag/native-upstream-v2) cover 20 landings and two operator-assisted conflict repairs.
-
-[Watch two Flask conflicts resolve concurrently](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/first-merget-upstream-v2/first-rehearsal-concurrent-resolutions.mp4) in the first recorded Merget run. All 20 PRs were open. The routing and streaming resolvers overlapped for **12.390 seconds**. The [downloadable player](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/first-merget-upstream-v2/first-rehearsal-player.zip) includes both before-and-after diffs and the observed queue snapshot. Unzip it and open `index.html` to play, pause, or inspect either repair.
+The exhibit PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tree/main). This documentation branch contains the seed and provenance. Each public diff includes any prerequisites needed on Flask 3.0.3. [Upstream and exhibit diff sizes](demo/upstream-provenance.json)
 
 ## Results with all 20 PRs open
 
-| Required integration CI | GitHub merge queue | Merget | Reduction from GitHub |
+| Required integration CI | GitHub merge queue | Merget | Change |
 | --- | ---: | ---: | ---: |
-| Active CI time | 112 s | 79 s | 33 s (29.5% less) |
-| Summed runner time | 254 runner-seconds | 79 runner-seconds | 175 runner-seconds (68.9% less) |
-| Required jobs | 20 | 6 | 14 jobs (70% fewer) |
+| Active CI time | 112 s | 79 s | 29.5% less |
+| Summed runner time | 254 runner-seconds | 79 runner-seconds | 68.9% less |
+| Jobs | 20 | 6 | 70% fewer |
 
-Both queues landed 20 of 20 PRs and passed the same final tests. Active CI counts each second with at least one required integration job running. Summed runner time counts each job from start to completion, including jobs running concurrently. [Verify the CI intervals](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/integration-ci.json) · [Compare the recorded runs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2-ci) · [Watch GitHub and Merget side by side](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/github-and-merget-recorded-ci-and-conflicts.mp4) · [Inspect the PR ranking reasons](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/source-prs-and-order.json)
+Both queues landed all 20 PRs. Active CI counts overlapping jobs once. Runner time adds each job’s duration. [CI jobs, commit SHAs and intervals](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/integration-ci.json)
 
-## Conflict resolution time
+Exhibit #21 opened twentieth and ranked fourth in Merget’s initial plan because its change was independent. Merget ran six integration batches containing 5, 5, 4, 2, 1 and 3 PRs. [Plan and landing order](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/source-prs-and-order.json) · [Frozen inputs](https://github.com/MergetAI/flask-queue-demo-v2/blob/demo-inputs/demo/frozen.json)
 
-**Merget resolved the merge conflicts in this 20-PR run without a human editing or pushing a conflict fix. All 20 PRs landed with zero unresolved merge conflicts and zero failures in the clean build and test checks.** Batch landing was authorized six times and preparation was retried once. Those actions are recorded separately from writing conflict fixes. [Final tree and clean-test evidence](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/clean-flask-build-and-runtime.json)
+## Conflict resolution
 
-| Repair clock | Observed time | What was timed |
-| --- | ---: | --- |
-| GitHub native queue + Codex as operator | **47.000 s** | From recorded conflict to published repair on each PR. The two windows lasted 34.447 s and 47.000 s and overlapped. |
-| Codex operator session | **13.539 s** | One timed session in which the operator handled both PRs. |
-| Merget in-queue resolver, official run | **18.766 s** | Time with at least one of five completed textual resolution steps active. Four reused a saved fix and one made a fresh model call. Six additional starts had no measured end. |
-| Merget in-queue resolver, separate first rehearsal | **40.654 s** | Elapsed time for two fresh repairs covering 53.044 combined resolver-seconds, with **12.390 s** running in parallel. |
+GitHub’s native queue leaves merge conflicts for an external operator. Codex pushed fixes to two PR branches outside the queue and returned both PRs to it. Merget resolved conflicts during preparation without a human editing or pushing a fix. [GitHub streaming repair](https://github.com/MergetAI/flask-queue-demo-github/pull/32) · [GitHub trusted-host repair](https://github.com/MergetAI/flask-queue-demo-github/pull/35) · [Merget resolver events](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/resolver-intervals.json)
 
-Codex was the external operator for the GitHub run. Without an external operator, GitHub’s native merge queue leaves merge conflicts unresolved. It can still land clean PRs. In this run, the queue removed the two affected PRs. Codex resolved the conflicts, pushed both commits and re-enqueued the PRs after their checks passed. On Merget, the resolver supplied the fixes during queue preparation. GitHub’s timer ends at publication and Merget’s timer covers recorded resolver work on different integration diffs. [Repair intervals](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/resolver-intervals.json) · [Native streaming repair](https://github.com/MergetAI/flask-queue-demo-github/pull/32) · [Native trusted-host repair](https://github.com/MergetAI/flask-queue-demo-github/pull/35) · [GitHub merge queue behavior](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue#failing-ci) · [Watch the two fresh repairs](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/first-merget-upstream-v2/first-rehearsal-concurrent-resolutions.mp4)
+All 20 PRs landed on Merget with zero unresolved merge conflicts. A clean install of the final Flask wheel passed 500 core tests, 32 example tests and seven consumer checks. [Clean build and runtime receipt](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/clean-flask-build-and-runtime.json)
 
-## Model tokens used for repairs
+Five completed Merget textual resolution steps were active for **18.766 seconds** in total, counting overlap once. Four reused a saved fix and one used a new model call. Including the six semantic finding reviews gives **323.7 seconds** of reconstructed active repair work. Each review recorded a dismissal and made no code edits. [Repair intervals](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/reconstructed-repair-time.json) · [PR #10 stage breakdown](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/dashboard-stage-times.json)
 
-| Model usage recorded for conflict repair | Model requests | Uncached input | Cached input | Output incl. reasoning | Total tokens |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| GitHub-side external Codex operator, both repairs | 4 | 2,856 | 289,024 | 770 | **292,650** |
-| Merget, official textual resolution | 1 | 5,843 | 0 | 819 | **6,662** |
-| Merget, official semantic repair | 74 | 389,127 | 2,444,601 | 22,201 | **2,855,929** |
-| **Merget, both recorded repair stages** | **75** | **394,970** | **2,444,601** | **23,020** | **2,862,591** |
+In a separate first rehearsal, Merget resolved two conflicts on #10 and #14 concurrently. The two repairs occupied 40.654 seconds, including 12.390 seconds when both were active. [Replay both repairs and inspect their diffs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/first-merget-upstream-v2)
 
-On the GitHub side, the tokens belong to the external Codex operator. The four responses opened both worktrees, coordinated the repair, inspected the conflicts and submitted both edits for testing. The operator reused a long cached context. Merget’s four saved textual fixes required no new model request. Its separate semantic repair stage is included in the total. Each row counts cached input once and includes reasoning in output. The two systems performed different repair work. [Token breakdown and source receipts](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/repair-model-tokens.json)
+## Model usage
+
+The external Codex operator recorded **292,650 tokens across four requests** for the two native repairs. Merget recorded **2,862,591 tokens across 75 repair requests**. It used 6,662 tokens on one textual resolution request and 2,855,929 on 74 semantic review requests. PR #10’s six advisory requests are outside the repair total. [Token accounting by phase](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/repair-model-tokens.json)
+
+[Full comparison](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2-ci) · [Side-by-side recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/github-and-merget-recorded-ci-and-conflicts.mp4)
 
 ## Verify the landed Flask build
 
