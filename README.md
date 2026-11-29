@@ -26,7 +26,7 @@ All 20 PRs landed on Merget with zero unresolved merge conflicts. A clean instal
 
 Five completed Merget textual resolution steps were active for **18.766 seconds** in total, counting overlap once. Four reused a saved fix and one used a new model call. Including the six semantic finding reviews gives **323.7 seconds** of reconstructed active repair work. Each review recorded a dismissal and made no code edits. [Repair intervals](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/reconstructed-repair-time.json) · [PR #10 stage breakdown](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/dashboard-stage-times.json)
 
-In a separate Merget rehearsal, the streaming and routing repairs occupied **40.654 seconds** of elapsed time, including **12.390 seconds** with both active. [Replay the parallel repairs and inspect their diffs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/first-merget-upstream-v2)
+In a separate Merget rehearsal, the streaming and routing repairs occupied **40.654 seconds** of elapsed time, including **12.390 seconds** with both active. The model requests for those repairs used **17,138 tokens**. [Rehearsal token receipt](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/merget-repair-model-usage.json) [Replay the parallel repairs and inspect their diffs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/first-merget-upstream-v2)
 
 ## Model usage
 
