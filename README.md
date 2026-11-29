@@ -20,6 +20,8 @@ Both queues landed 20 of 20 PRs and passed the same final tests. Active CI count
 
 ## Conflict resolution time
 
+**Merget resolved the merge conflicts in this 20-PR run without a human editing or pushing a conflict fix. All 20 PRs landed with zero unresolved merge conflicts and zero failures in the clean build and test checks.** Batch landing was authorized six times and preparation was retried once. Those actions are recorded separately from writing conflict fixes. [Final tree and clean-test evidence](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/clean-flask-build-and-runtime.json)
+
 | Repair clock | Observed time | What was timed |
 | --- | ---: | --- |
 | GitHub native queue + Codex as operator | **47.000 s** | From recorded conflict to published repair on each PR. The two windows lasted 34.447 s and 47.000 s and overlapped. |
