@@ -4,7 +4,7 @@ Explore [20 open pull requests](https://github.com/MergetAI/flask-queue-demo-v2/
 
 The median public PR changes **132.5 lines** (additions plus deletions). The middle two diffs change 132 and 133 lines. The smallest changes 15 and the largest changes 1,829. GitHub measures each PR against the same starting branch. Where an upstream change depends on an earlier contribution, the public diff includes that prerequisite. The [provenance manifest](demo/upstream-provenance.json) records upstream, incremental, and exhibit sizes separately.
 
-The public PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tree/main). This documentation branch contains the frozen inputs and the reproduction guide. The native [GitHub comparison](https://github.com/MergetAI/flask-queue-demo-github/pulls?q=is%3Apr+base%3Aupstream-v2) and the independent Merget capture use identical input commits and the same required GitHub Actions job, **Flask tests**. Integration CI and conflict resolution have separate receipts.
+The public PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tree/main). This documentation branch contains the frozen inputs and the reproduction guide. The native [GitHub comparison](https://github.com/MergetAI/flask-queue-demo-github/pulls?q=is%3Apr+base%3Aupstream-v2) and the independent Merget capture use identical input commits and the same required GitHub Actions job, **Flask tests**. Integration CI and conflict resolution have separate receipts. The [completed native run and recording](https://github.com/MergetAI/flask-queue-demo-github/releases/tag/native-upstream-v2) cover 20 landings and two operator-assisted conflict repairs.
 
 ## Workload
 
@@ -33,6 +33,6 @@ The public PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tre
 
 ## Reproduce the inputs
 
-The [seed release](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/upstream-workload-v2) contains the license, 20 original upstream diffs, the Git bundle, a portable seed script and a patch-only reconstruction path. The [frozen manifest](demo/frozen.json) matches the opening order, branch names, head SHAs and assigned PR numbers across the exhibit and both comparison runs. Each upstream release note that needed backporting is preserved in its own file under `changes/upstream/` to avoid artificial single-line changelog conflicts.
+The [seed release](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/upstream-workload-v2) contains the license, 20 original upstream diffs, the Git bundle, a portable seed script and a patch-only reconstruction path. The [frozen manifest](demo/frozen.json) matches the opening order, branch names, head SHAs and assigned PR numbers in the exhibit and the public GitHub comparison. The reviewed Merget evidence uses the same exhibit PR numbers. Each upstream release note that needed backporting is preserved in its own file under `changes/upstream/` to avoid artificial single-line changelog conflicts.
 
 Flask and its documentation are distributed under the [Pallets Flask license](LICENSE.txt). [Original Flask README](README-Flask.md)
