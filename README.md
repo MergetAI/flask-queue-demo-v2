@@ -35,4 +35,10 @@ The public PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tre
 
 The [seed release](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/upstream-workload-v2) contains the license, 20 original upstream diffs, the Git bundle, a portable seed script and a patch-only reconstruction path. The [frozen manifest](demo/frozen.json) matches the opening order, branch names, head SHAs and assigned PR numbers in the exhibit and the public GitHub comparison. The reviewed Merget evidence uses the same exhibit PR numbers. Each upstream release note that needed backporting is preserved in its own file under `changes/upstream/` to avoid artificial single-line changelog conflicts.
 
+To check the exhibit against its opening observation after at least 24 hours, run this from the documentation branch:
+
+```sh
+python3 demo/check-exhibit.py demo/frozen.json /tmp/flask-exhibit-observation.json --after-day demo/opening-observation.json
+```
+
 Flask and its documentation are distributed under the [Pallets Flask license](LICENSE.txt). [Original Flask README](README-Flask.md)
