@@ -6,6 +6,8 @@ The median public PR changes **132.5 lines** (additions plus deletions). The mid
 
 The public PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tree/main). This documentation branch contains the frozen inputs and the reproduction guide. The native [GitHub comparison](https://github.com/MergetAI/flask-queue-demo-github/pulls?q=is%3Apr+base%3Aupstream-v2) and the independent Merget capture use identical input commits and the same required GitHub Actions job, **Flask tests**. Integration CI and conflict resolution have separate receipts. The [completed native run and recording](https://github.com/MergetAI/flask-queue-demo-github/releases/tag/native-upstream-v2) cover 20 landings and two operator-assisted conflict repairs.
 
+[Watch two Flask conflicts resolve concurrently](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/first-merget-upstream-v2/first-rehearsal-concurrent-resolutions.mp4) in the first recorded Merget run. All 20 PRs were open. The routing and streaming resolvers overlapped for **12.390 seconds**. The [downloadable player](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/first-merget-upstream-v2/first-rehearsal-player.zip) includes both before-and-after diffs and the observed queue snapshot. Unzip it and open `index.html` to play, pause, or inspect either repair.
+
 ## Workload
 
 | Exhibit PR | Upstream Flask change | Additions | Deletions |
