@@ -18,16 +18,27 @@ The public PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tre
 
 Both queues landed 20 of 20 PRs and passed the same final tests. Active CI counts each second with at least one required integration job running. Summed runner time counts each job from start to completion, including jobs running concurrently. [Verify the CI intervals](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/integration-ci.json) · [Compare the recorded runs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2-ci) · [Watch GitHub and Merget side by side](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/github-and-merget-recorded-ci-and-conflicts.mp4) · [Inspect the PR ranking reasons](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/source-prs-and-order.json)
 
-## Conflict resolution
+## Conflict resolution time
 
-| Conflict resolution across 20 landed PRs | GitHub merge queue | Merget | Change |
-| --- | ---: | ---: | ---: |
-| PRs landed without an operator pushing a conflict fix to the PR branch | 18/20 (90%) | 20/20 (100%) | +10 percentage points |
-| Operator-authored conflict-fix commits on PR branches | 2 | 0 | 2 fewer (100% reduction) |
+| Repair clock | Observed time | What was timed |
+| --- | ---: | --- |
+| GitHub native queue + Codex as operator | **47.000 s** | From recorded conflict to published repair on each PR. The two windows lasted 34.447 s and 47.000 s and overlapped. |
+| Codex operator session | **13.539 s** | One timed session in which the operator handled both PRs. |
+| Merget in-queue resolver, official run | **18.766 s** | Time with at least one of five completed textual resolution steps active. Four reused a saved fix and one made a fresh model call. Six additional starts had no measured end. |
+| Merget in-queue resolver, separate first rehearsal | **40.654 s** | Elapsed time for two fresh repairs covering 53.044 combined resolver-seconds, with **12.390 s** running in parallel. |
 
-GitHub removed the streaming-helper and trusted-host PRs from its queue. A Codex-assisted operator pushed a repair to each branch. Both new heads passed checks and re-entered the queue. Merget handled repairs in its queue, and all 20 PRs landed without an operator pushing a repair commit. These counts cover conflict fixes. The Merget run also included six batch landing requests and one preparation retry. [Streaming repair commit](https://github.com/MergetAI/flask-queue-demo-github/commit/87d3ad73c86238f3467bbce4e136caac1c94fd8a) · [Trusted-host repair commit](https://github.com/MergetAI/flask-queue-demo-github/commit/b1245fb0ba05c321bb62dedefe2492f0f3234b73) · [Conflict-resolution measurements](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/conflict-resolution-scorecard.json)
+Codex was the external operator for the GitHub run. Without an external operator, GitHub’s native merge queue leaves merge conflicts unresolved. It can still land clean PRs. In this run, the queue removed the two affected PRs. Codex resolved the conflicts, pushed both commits and re-enqueued the PRs after their checks passed. On Merget, the resolver supplied the fixes during queue preparation. GitHub’s timer ends at publication and Merget’s timer covers recorded resolver work on different integration diffs. [Repair intervals](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/resolver-intervals.json) · [Native streaming repair](https://github.com/MergetAI/flask-queue-demo-github/pull/32) · [Native trusted-host repair](https://github.com/MergetAI/flask-queue-demo-github/pull/35) · [GitHub merge queue behavior](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue#failing-ci) · [Watch the two fresh repairs](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/first-merget-upstream-v2/first-rehearsal-concurrent-resolutions.mp4)
 
-GitHub’s two repairs were timed separately. From confirmed conflict to published repair they took 34.447 and 47 seconds. Merget reused four saved resolutions and ran one fresh model repair. The five completed textual resolution intervals occupied 18.766 seconds, including 0.522 seconds of overlap between the fresh repair and a saved resolution. Six other phase starts had no recorded end. In the separate first rehearsal, the two fresh repairs did **53.04 resolver-seconds of work in 40.65 seconds**. They overlapped for **12.39 seconds**. [Native repair ledger](https://github.com/MergetAI/flask-queue-demo-github/releases/tag/native-upstream-v2) · [Earlier rehearsal](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/first-merget-upstream-v2)
+## Model tokens used for repairs
+
+| Model usage recorded for conflict repair | Model requests | Uncached input | Cached input | Output incl. reasoning | Total tokens |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| GitHub-side external Codex operator, both repairs | 4 | 2,856 | 289,024 | 770 | **292,650** |
+| Merget, official textual resolution | 1 | 5,843 | 0 | 819 | **6,662** |
+| Merget, official semantic repair | 74 | 389,127 | 2,444,601 | 22,201 | **2,855,929** |
+| **Merget, both recorded repair stages** | **75** | **394,970** | **2,444,601** | **23,020** | **2,862,591** |
+
+On the GitHub side, the tokens belong to the external Codex operator. The four responses opened both worktrees, coordinated the repair, inspected the conflicts and submitted both edits for testing. The operator reused a long cached context. Merget’s four saved textual fixes required no new model request. Its separate semantic repair stage is included in the total. Each row counts cached input once and includes reasoning in output. The two systems performed different repair work. [Token breakdown and source receipts](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/repair-model-tokens.json)
 
 ## Workload
 
