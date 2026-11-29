@@ -8,6 +8,19 @@ The public PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tre
 
 [Watch two Flask conflicts resolve concurrently](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/first-merget-upstream-v2/first-rehearsal-concurrent-resolutions.mp4) in the first recorded Merget run. All 20 PRs were open. The routing and streaming resolvers overlapped for **12.390 seconds**. The [downloadable player](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/first-merget-upstream-v2/first-rehearsal-player.zip) includes both before-and-after diffs and the observed queue snapshot. Unzip it and open `index.html` to play, pause, or inspect either repair.
 
+## Results with all 20 PRs open
+
+| Measurement | GitHub merge queue | Merget |
+| --- | ---: | ---: |
+| Required integration CI active time | 112 seconds | 79 seconds |
+| Summed duration of required CI jobs | 254 runner-seconds | 79 runner-seconds |
+| Required integration jobs | 20 | 6 |
+| From admission to the last landing | 4m 07s | 44m 35s |
+
+Both queues landed all 20 PRs and passed the same final tests. The active CI clock counts each second with at least one required integration job running once. Merget used 29.5% less active CI in this run. Its end-to-end time includes a 38m 29s planning interruption after the GitHub App hit a rate limit. [Compare the recorded runs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2) · [Watch both queues](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2/github-and-merget-ci-and-repairs.mp4)
+
+GitHub needed two operator-assisted repairs. From confirmed conflict to published repair they took 34.447 and 47 seconds. Merget reused four saved resolutions and ran one fresh model repair. The five completed textual resolution intervals occupied 18.766 seconds, including 0.522 seconds of overlap between the fresh repair and a saved resolution. Six other phase starts had no recorded end. During the earlier rehearsal, two fresh repairs overlapped for 12.390 seconds. [Native repair ledger](https://github.com/MergetAI/flask-queue-demo-github/releases/tag/native-upstream-v2) · [Earlier rehearsal](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/first-merget-upstream-v2)
+
 ## Workload
 
 | Exhibit PR | Upstream Flask change | Additions | Deletions |
