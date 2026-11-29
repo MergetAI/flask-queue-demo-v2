@@ -20,17 +20,17 @@ Exhibit #21 opened twentieth and ranked fourth in Merget’s initial plan becaus
 
 ## Conflict resolution
 
-GitHub’s native queue leaves merge conflicts for an external operator. The operator pushed fixes to two PR branches outside the queue and returned both PRs to it. Merget resolved conflicts during preparation without a human editing or pushing a fix. [GitHub streaming repair](https://github.com/MergetAI/flask-queue-demo-github/pull/32) · [GitHub trusted-host repair](https://github.com/MergetAI/flask-queue-demo-github/pull/35) · [Merget resolver events](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/resolver-intervals.json)
+Codex acted as the external operator for GitHub’s native queue. It pushed conflict fixes to PR branches outside the queue and re-enqueued the PRs. Merget resolved conflicts during queue preparation without a human editing or pushing a fix. [GitHub streaming repair](https://github.com/MergetAI/flask-queue-demo-github/pull/32) · [GitHub trusted-host repair](https://github.com/MergetAI/flask-queue-demo-github/pull/35) · [Merget resolver events](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/resolver-intervals.json)
 
 All 20 PRs landed on Merget with zero unresolved merge conflicts. A clean install of the final Flask wheel passed 500 core tests, 32 example tests and seven consumer checks. [Clean build and runtime receipt](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/clean-flask-build-and-runtime.json)
 
 Five completed Merget textual resolution steps were active for **18.766 seconds** in total, counting overlap once. Four reused a saved fix and one used a new model call. Including the six semantic finding reviews gives **323.7 seconds** of reconstructed active repair work. Each review recorded a dismissal and made no code edits. [Repair intervals](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/reconstructed-repair-time.json) · [PR #10 stage breakdown](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/dashboard-stage-times.json)
 
-In a separate first rehearsal, Merget resolved two conflicts on #10 and #14 concurrently. The two repairs occupied 40.654 seconds, including 12.390 seconds when both were active. [Replay both repairs and inspect their diffs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/first-merget-upstream-v2)
+In a separate Merget rehearsal, the streaming and routing repairs occupied **40.654 seconds** of elapsed time, including **12.390 seconds** with both active. [Replay the parallel repairs and inspect their diffs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/first-merget-upstream-v2)
 
 ## Model usage
 
-The external operator recorded **292,650 tokens across four requests** for the two native repairs. Merget recorded **2,862,591 tokens across 75 repair requests**. It used 6,662 tokens on one textual resolution request and 2,855,929 on 74 semantic review requests. PR #10’s six advisory requests are outside the repair total. [Token accounting by phase](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/repair-model-tokens.json)
+For the official run, **GitHub + Codex recorded 292,650 tokens** across four operator responses. **Merget recorded 2,862,591 tokens** across 75 repair requests, comprising **6,662** for textual resolution and **2,855,929** for semantic review. PR #10’s advisory reviews are outside those totals. [Token accounting by phase](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/repair-model-tokens.json)
 
 [Full comparison](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2-ci) · [Side-by-side recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/github-and-merget-recorded-ci-and-conflicts.mp4)
 
