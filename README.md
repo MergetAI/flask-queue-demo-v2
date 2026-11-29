@@ -10,13 +10,13 @@ The public PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tre
 
 ## Results with all 20 PRs open
 
-| Measurement | GitHub merge queue | Merget |
-| --- | ---: | ---: |
-| Required integration CI active time | 112 seconds | 79 seconds |
-| Summed duration of required CI jobs | 254 runner-seconds | 79 runner-seconds |
-| Required integration jobs | 20 | 6 |
+| Required integration CI | GitHub merge queue | Merget | Reduction from GitHub |
+| --- | ---: | ---: | ---: |
+| Active CI time | 112 s | 79 s | 33 s (29.5% less) |
+| Summed runner time | 254 runner-seconds | 79 runner-seconds | 175 runner-seconds (68.9% less) |
+| Required jobs | 20 | 6 | 14 jobs (70% fewer) |
 
-Both queues landed all 20 PRs and passed the same final tests. The active CI clock counts each second with at least one required integration job running once. Merget used 29.5% less active CI in this run. [Compare the recorded runs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2-ci) · [Watch GitHub and Merget side by side](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/github-and-merget-recorded-ci-and-conflicts.mp4) · [Inspect the PR ranking reasons](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/source-prs-and-order.json)
+Both queues landed 20 of 20 PRs and passed the same final tests. Active CI counts each second with at least one required integration job running. Summed runner time counts each job from start to completion, including jobs running concurrently. [Verify the CI intervals](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/integration-ci.json) · [Compare the recorded runs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2-ci) · [Watch GitHub and Merget side by side](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/github-and-merget-recorded-ci-and-conflicts.mp4) · [Inspect the PR ranking reasons](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/source-prs-and-order.json)
 
 GitHub needed two operator-assisted repairs. From confirmed conflict to published repair they took 34.447 and 47 seconds. Merget reused four saved resolutions and ran one fresh model repair. The five completed textual resolution intervals occupied 18.766 seconds, including 0.522 seconds of overlap between the fresh repair and a saved resolution. Six other phase starts had no recorded end. During the earlier rehearsal, two fresh repairs overlapped for 12.390 seconds. [Native repair ledger](https://github.com/MergetAI/flask-queue-demo-github/releases/tag/native-upstream-v2) · [Earlier rehearsal](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/first-merget-upstream-v2)
 
