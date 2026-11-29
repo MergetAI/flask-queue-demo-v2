@@ -2,7 +2,7 @@
 
 Explore 20 open PRs backported from Pallets Flask onto 3.0.3. The exhibit preserves the original heads so you can inspect each change before integration. Both queues received the same commits and used the same required **Flask tests** job. The median exhibit PR changes 132.5 lines.
 
-[Download the dashboard replay](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/flask-replay-upstream-v2-r7/flask-release.zip) · [View the 20 PRs](https://github.com/MergetAI/flask-queue-demo-v2/pulls) · [Native GitHub queue recording](https://github.com/MergetAI/flask-queue-demo-github/releases/tag/native-upstream-v2)
+**[Try the live demo](https://demo.merget.ai/)** · [Download the dashboard replay](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/flask-replay-upstream-v2-r10/flask-release.zip) · [View the 20 PRs](https://github.com/MergetAI/flask-queue-demo-v2/pulls) · [Native GitHub queue recording](https://github.com/MergetAI/flask-queue-demo-github/releases/tag/native-upstream-v2)
 
 The exhibit PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tree/main). This documentation branch contains the seed and provenance. Each public diff includes any prerequisites needed on Flask 3.0.3. [Upstream and exhibit diff sizes](demo/upstream-provenance.json)
 
