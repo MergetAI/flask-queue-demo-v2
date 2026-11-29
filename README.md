@@ -20,7 +20,7 @@ Exhibit #21 opened twentieth and ranked fourth in Merget’s initial plan becaus
 
 ## Conflict resolution
 
-GitHub’s native queue leaves merge conflicts for an external operator. Codex pushed fixes to two PR branches outside the queue and returned both PRs to it. Merget resolved conflicts during preparation without a human editing or pushing a fix. [GitHub streaming repair](https://github.com/MergetAI/flask-queue-demo-github/pull/32) · [GitHub trusted-host repair](https://github.com/MergetAI/flask-queue-demo-github/pull/35) · [Merget resolver events](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/resolver-intervals.json)
+GitHub’s native queue leaves merge conflicts for an external operator. The operator pushed fixes to two PR branches outside the queue and returned both PRs to it. Merget resolved conflicts during preparation without a human editing or pushing a fix. [GitHub streaming repair](https://github.com/MergetAI/flask-queue-demo-github/pull/32) · [GitHub trusted-host repair](https://github.com/MergetAI/flask-queue-demo-github/pull/35) · [Merget resolver events](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/resolver-intervals.json)
 
 All 20 PRs landed on Merget with zero unresolved merge conflicts. A clean install of the final Flask wheel passed 500 core tests, 32 example tests and seven consumer checks. [Clean build and runtime receipt](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/clean-flask-build-and-runtime.json)
 
@@ -30,7 +30,7 @@ In a separate first rehearsal, Merget resolved two conflicts on #10 and #14 conc
 
 ## Model usage
 
-The external Codex operator recorded **292,650 tokens across four requests** for the two native repairs. Merget recorded **2,862,591 tokens across 75 repair requests**. It used 6,662 tokens on one textual resolution request and 2,855,929 on 74 semantic review requests. PR #10’s six advisory requests are outside the repair total. [Token accounting by phase](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/repair-model-tokens.json)
+The external operator recorded **292,650 tokens across four requests** for the two native repairs. Merget recorded **2,862,591 tokens across 75 repair requests**. It used 6,662 tokens on one textual resolution request and 2,855,929 on 74 semantic review requests. PR #10’s six advisory requests are outside the repair total. [Token accounting by phase](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/repair-model-tokens.json)
 
 [Full comparison](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2-ci) · [Side-by-side recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/github-and-merget-recorded-ci-and-conflicts.mp4)
 
