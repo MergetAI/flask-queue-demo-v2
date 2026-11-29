@@ -13,9 +13,9 @@ The exhibit PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tr
 | Active integration CI time | 112 s | 79 s | 29.5% less |
 | Summed CI runner time | 254 runner-seconds | 79 runner-seconds | 68.9% less |
 | Required integration jobs | 20 | 6 | 70% fewer |
-| Recorded model tokens | 292,650 | 2,862,591 | 9.78× as many |
+| Conflict-fix model tokens | 292,650 | 6,662 | 97.7% fewer recorded tokens |
 
-The GitHub figure counts four recorded responses from Codex, the external operator who pushed branch fixes outside the queue. Merget recorded **6,662 tokens for textual resolution** and **2,855,929 for semantic review** across 75 repair requests. Additional advisory reviews are outside the repair total. [Token accounting by phase](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/repair-model-tokens.json)
+The GitHub + Codex total covers four responses from opening the conflicted worktrees through submitting edits for local testing, including inspection, coordination and editing. Merget recorded new tokens for one textual-resolution model call in this capture. It could reuse validated textual fixes from earlier runs without new model calls. The percentage applies only to these recorded conflict-fix operations. Semantic finding reviews and CI are outside this token comparison. [Token accounting by phase](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/repair-model-tokens.json)
 
 Both queues landed all 20 PRs. Active CI counts overlapping jobs once. Runner time adds each job’s duration. [CI jobs, commit SHAs and intervals](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/integration-ci.json)
 
@@ -31,7 +31,7 @@ Five completed Merget textual resolution steps were active for **18.766 seconds*
 
 In a separate Merget rehearsal, the streaming and routing repairs occupied **40.654 seconds** of elapsed time, including **12.390 seconds** with both active. The model requests for those repairs used **17,138 tokens**. [Rehearsal token receipt](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/merget-repair-model-usage.json) [Replay the parallel repairs and inspect their diffs](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/first-merget-upstream-v2)
 
-[Full comparison](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2-ci) · [Side-by-side recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/flask-queue-side-by-side-v1.mp4) · [Earlier comparison recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/github-and-merget-recorded-ci-and-conflicts.mp4)
+[Full comparison](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2-ci) · [Archived split-screen recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/flask-queue-side-by-side-v1.mp4) · [Earlier comparison recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/github-and-merget-recorded-ci-and-conflicts.mp4)
 
 ## Verify the landed Flask build
 
