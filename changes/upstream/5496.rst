@@ -1,0 +1,2 @@
+-   Provide a configuration option to control automatic option
+    responses. :pr:`5496`
