@@ -1,0 +1,243 @@
+{
+  "method": {
+    "github": "Codex runs outside GitHub’s queue. Add session input and output once. Input already includes cached input and output includes reasoning.",
+    "merget": "Sum each distinct measured request group across all runs, including failed attempts. The recorded input, cache read, cache write, output and reasoning categories are disjoint. Token counts are usage, not dollar costs."
+  },
+  "settings": {
+    "optionalSemanticReview": "off",
+    "resolutionScope": "blocking",
+    "layer2Blocking": "evidence",
+    "advisoryStagesRun": 0,
+    "runsReportingAdvisoryStatus": 30
+  },
+  "phaseDefinitions": {
+    "textualConflictResolution": "R1 resolve: edit conflicting text on the predicted merge.",
+    "certificationFindingRepair": "R2 repair: investigate blocking semantic findings on the integrated code. These investigations ended in dismissals without edits.",
+    "allRecorded": "All measured Merget requests in both phases, including retries."
+  },
+  "githubCodex": {
+    "sessions": [
+      {
+        "nativePR": 55,
+        "tokens": {
+          "input_tokens": 269860,
+          "cached_input_tokens": 249344,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1661,
+          "reasoning_output_tokens": 38
+        },
+        "start": "2026-11-30T06:06:53.545959+00:00",
+        "validatedPush": "2026-11-30T06:07:41.908845+00:00"
+      },
+      {
+        "nativePR": 52,
+        "tokens": {
+          "input_tokens": 423662,
+          "cached_input_tokens": 396928,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2767,
+          "reasoning_output_tokens": 299
+        },
+        "start": "2026-11-30T06:07:49.480258+00:00",
+        "validatedPush": "2026-11-30T06:08:58.131269+00:00"
+      }
+    ],
+    "totalTokens": 697950
+  },
+  "merget": {
+    "textualConflictResolution": {
+      "requests": 5,
+      "input_tokens": 30817,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "output_tokens": 1815,
+      "reasoning_tokens": 10278,
+      "totalTokens": 42910
+    },
+    "certificationFindingRepair": {
+      "requests": 51,
+      "input_tokens": 271956,
+      "cache_read_tokens": 2039179,
+      "cache_write_tokens": 0,
+      "output_tokens": 7803,
+      "reasoning_tokens": 13786,
+      "totalTokens": 2332724
+    },
+    "allRecorded": {
+      "requests": 56,
+      "input_tokens": 302773,
+      "cache_read_tokens": 2039179,
+      "cache_write_tokens": 0,
+      "output_tokens": 9618,
+      "reasoning_tokens": 24064,
+      "totalTokens": 2375634
+    },
+    "includedFromFailedRuns": {
+      "requests": 19,
+      "input_tokens": 120473,
+      "cache_read_tokens": 1129196,
+      "cache_write_tokens": 0,
+      "output_tokens": 3632,
+      "reasoning_tokens": 13437,
+      "totalTokens": 1266738
+    },
+    "runDetailsInspected": 54,
+    "runsWithMeterRows": 7,
+    "meterRows": 9
+  },
+  "mergetMeters": [
+    {
+      "capturePR": 4,
+      "exhibitPR": 4,
+      "runId": "a4ca518c-3a7b-4716-8d6b-3032d06add00",
+      "runStatus": "succeeded",
+      "phase": "repair",
+      "rung": "r2",
+      "requests": 13,
+      "input_tokens": 55329,
+      "output_tokens": 1338,
+      "reasoning_tokens": 2213,
+      "cache_read_tokens": 361966,
+      "cache_write_tokens": 0,
+      "wall_ms": 145038,
+      "tokens": 420846
+    },
+    {
+      "capturePR": 9,
+      "exhibitPR": 10,
+      "runId": "226f7e1f-0175-4490-b726-26882f693845",
+      "runStatus": "succeeded",
+      "phase": "resolve",
+      "rung": "r1",
+      "requests": 1,
+      "input_tokens": 5843,
+      "output_tokens": 226,
+      "reasoning_tokens": 0,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "wall_ms": 6943,
+      "tokens": 6069
+    },
+    {
+      "capturePR": 9,
+      "exhibitPR": 10,
+      "runId": "50b8227d-e7cf-4daf-86ae-18763b58ae51",
+      "runStatus": "succeeded",
+      "phase": "resolve",
+      "rung": "r1",
+      "requests": 1,
+      "input_tokens": 6018,
+      "output_tokens": 226,
+      "reasoning_tokens": 820,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "wall_ms": 15294,
+      "tokens": 7064
+    },
+    {
+      "capturePR": 13,
+      "exhibitPR": 14,
+      "runId": "713d5e19-3ec7-4824-a31b-912ecadeb13e",
+      "runStatus": "succeeded",
+      "phase": "resolve",
+      "rung": "r1",
+      "requests": 1,
+      "input_tokens": 7692,
+      "output_tokens": 349,
+      "reasoning_tokens": 4098,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "wall_ms": 54709,
+      "tokens": 12139
+    },
+    {
+      "capturePR": 13,
+      "exhibitPR": 14,
+      "runId": "713d5e19-3ec7-4824-a31b-912ecadeb13e",
+      "runStatus": "succeeded",
+      "phase": "repair",
+      "rung": "r2",
+      "requests": 9,
+      "input_tokens": 62509,
+      "output_tokens": 2072,
+      "reasoning_tokens": 0,
+      "cache_read_tokens": 311796,
+      "cache_write_tokens": 0,
+      "wall_ms": 75029,
+      "tokens": 376377
+    },
+    {
+      "capturePR": 13,
+      "exhibitPR": 14,
+      "runId": "4e83bdb1-9477-4a75-b824-ec304d709ad7",
+      "runStatus": "failed",
+      "phase": "resolve",
+      "rung": "r1",
+      "requests": 1,
+      "input_tokens": 7598,
+      "output_tokens": 349,
+      "reasoning_tokens": 5268,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "wall_ms": 78357,
+      "tokens": 13215
+    },
+    {
+      "capturePR": 13,
+      "exhibitPR": 14,
+      "runId": "4e83bdb1-9477-4a75-b824-ec304d709ad7",
+      "runStatus": "failed",
+      "phase": "repair",
+      "rung": "r2",
+      "requests": 18,
+      "input_tokens": 112875,
+      "output_tokens": 3283,
+      "reasoning_tokens": 8169,
+      "cache_read_tokens": 1129196,
+      "cache_write_tokens": 0,
+      "wall_ms": 286566,
+      "tokens": 1253523
+    },
+    {
+      "capturePR": 15,
+      "exhibitPR": 16,
+      "runId": "7e68c5f3-9310-4a0c-bd43-711c225eff58",
+      "runStatus": "succeeded",
+      "phase": "resolve",
+      "rung": "r1",
+      "requests": 1,
+      "input_tokens": 3666,
+      "output_tokens": 665,
+      "reasoning_tokens": 92,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "wall_ms": 12463,
+      "tokens": 4423
+    },
+    {
+      "capturePR": 17,
+      "exhibitPR": 18,
+      "runId": "b99141a5-eb0f-4dc7-9799-f97259b0301c",
+      "runStatus": "succeeded",
+      "phase": "repair",
+      "rung": "r2",
+      "requests": 11,
+      "input_tokens": 41243,
+      "output_tokens": 1110,
+      "reasoning_tokens": 3404,
+      "cache_read_tokens": 236221,
+      "cache_write_tokens": 0,
+      "wall_ms": 100534,
+      "tokens": 281978
+    }
+  ],
+  "caseStudy": {
+    "capturePR": 13,
+    "exhibitPR": 14,
+    "failedRun": "4e83bdb1-9477-4a75-b824-ec304d709ad7",
+    "error": "GitHub is rate limiting Merget; the run is retried.",
+    "firstAttempt": "Certified tree recorded, six Layer 2 alerts dismissed, no fix-verification commit published.",
+    "retryRun": "713d5e19-3ec7-4824-a31b-912ecadeb13e",
+    "retryOutcome": "Same PR head. Verification CI passed and the PR landed."
+  }
+}

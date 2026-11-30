@@ -6,9 +6,33 @@ Explore 20 open PRs backported from Pallets Flask onto 3.0.3. The exhibit preser
 
 The exhibit PRs target [main](https://github.com/MergetAI/flask-queue-demo-v2/tree/main). This documentation branch contains the seed and provenance. Each public diff includes any prerequisites needed on Flask 3.0.3. [Upstream and exhibit diff sizes](demo/upstream-provenance.json)
 
-## Results with all 20 PRs open
+## Latest benchmark · November 30, 2026 UTC
 
-| Official benchmark measure | GitHub merge queue + Codex | Merget | Merget relative to GitHub |
+Both queues landed all 20 original Flask changes. Merget tested compatible PRs together in six batches. GitHub tested 19 merge groups. Codex supplied GitHub’s external branch fixes. Merget fixed conflicting text inside the queue.
+
+| Measure | GitHub queue + Codex | Merget | Merget vs. GitHub |
+| --- | ---: | ---: | ---: |
+| Required integration jobs | 19 | 6 | 68.4% fewer |
+| Integration runner time | 222 s | 73 s | 67.1% less |
+| Active integration CI | 100 s | 73 s | 27.0% less |
+| Textual conflict-fix tokens | 697,950 | 42,910 | 93.9% fewer |
+| Tokens investigating blocking semantic findings | No such stage | 2,332,724 | — |
+| All recorded model tokens | 697,950 | 2,375,634 | 3.40× as many |
+| First queue admission to last landing | 5 min 31 s | 45 min 15 s | Raw wall time |
+
+**CI.** Both queues ran the same required Flask tests on the same starting commits. Runner time sums each job’s duration. Active time counts overlapping intervals once. Each reduction divides the difference by the GitHub value, for example (222 − 73) ÷ 222 = 67.1%. Both integration totals omit PR-head CI. Two additional Merget fix-verification jobs used 22 runner-seconds, bringing all Merget queue-branch checks to 95 runner-seconds.
+
+**Tokens.** Five Merget model requests resolved textual conflicts. With optional semantic review off, the queue still investigated blocking findings on integrated code. That took 51 model requests. The eight recorded alert dismissals across three PRs required no semantic code edits. On exhibit #14 (capture #13), the first investigation used 1,253,523 tokens. GitHub rate-limited Merget before a verification commit was published. A retry of the same head used another 376,377 investigation tokens. The totals include the failed attempt and provider-cached input on both sides. Codex input already includes cache reads and its output includes reasoning. Merget reports those categories separately.
+
+**Elapsed time.** Merget landed 19 PRs in 5 min 14 s. A GitHub HTTP 403 occurred during a 34 min 53 s gap between the first unhealthy and first recovered planning observations. The exact rate-limit-only duration is unknown. Both queue clocks retain every second from first admission to last landing.
+
+**Verification.** Both final commits contained all 20 original heads. Each compiled, built a wheel, passed 498 tests with two skips and served the expected health response from the installed package.
+
+[Fresh comparison](demo/benchmarks/cold-r3/comparison.json) · [CI jobs](demo/benchmarks/cold-r3/ci-jobs.json) · [Token receipts](demo/benchmarks/cold-r3/token-usage.json) · [Raw queue clocks](demo/benchmarks/cold-r3/timing.json) · [Opening order and batch membership](demo/benchmarks/cold-r3/workload.json)
+
+## Earlier recorded comparison · November 29, 2026 UTC
+
+| Earlier run measure | GitHub merge queue + Codex | Merget | Merget relative to GitHub |
 | --- | ---: | ---: | ---: |
 | Active integration CI time | 112 s | 79 s | 29.5% less |
 | Summed CI runner time | 254 runner-seconds | 79 runner-seconds | 68.9% less |
@@ -21,7 +45,7 @@ Both queues landed all 20 PRs. Active CI counts overlapping jobs once. Runner ti
 
 Exhibit #21 opened twentieth and ranked fourth in Merget’s initial plan because its change was independent. Merget ran six integration batches containing 5, 5, 4, 2, 1 and 3 PRs. [Plan and landing order](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/source-prs-and-order.json) · [Frozen inputs](https://github.com/MergetAI/flask-queue-demo-v2/blob/demo-inputs/demo/frozen.json)
 
-## Conflict resolution
+### Conflict resolution in the earlier recording
 
 Codex acted as the external operator for GitHub’s native queue. It pushed conflict fixes to PR branches outside the queue and re-enqueued the PRs. Merget resolved conflicts during queue preparation without a human editing or pushing a fix. [GitHub streaming repair](https://github.com/MergetAI/flask-queue-demo-github/pull/32) · [GitHub trusted-host repair](https://github.com/MergetAI/flask-queue-demo-github/pull/35) · [Merget resolver events](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/resolver-intervals.json)
 
@@ -33,7 +57,7 @@ In a separate Merget rehearsal, the streaming and routing repairs occupied **40.
 
 [Full comparison](https://github.com/MergetAI/flask-queue-demo-v2/releases/tag/queue-comparison-upstream-v2-ci) · [Watch the side-by-side queue recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/flask-queue-side-by-side-v4.mp4) · [Earlier recorded cut (v3)](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/flask-queue-side-by-side-v3.mp4) · [Previous split-screen recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/flask-queue-side-by-side-v2.mp4) · [Archived split-screen recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/flask-queue-side-by-side-v1.mp4) · [Earlier comparison recording](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/github-and-merget-recorded-ci-and-conflicts.mp4)
 
-## Verify the landed Flask build
+### Verification of the earlier recorded build
 
 The final Merget checkout compiled and produced a source distribution and wheel. In a new Python 3.12 environment, the installed wheel passed 498 core tests and 32 example tests with the benchmark dependency lock. Two optional greenlet tests were skipped. With greenlet installed in another clean environment, all 500 core tests passed. A separate consumer application exercised seven HTTP, context, resource-loading and CLI checks. The public native commit plus the published final-tree patch reproduced the same source distribution and wheel byte-for-byte. [Clean build, tests and runtime evidence](https://github.com/MergetAI/flask-queue-demo-v2/releases/download/queue-comparison-upstream-v2-ci/clean-flask-build-and-runtime.json)
 

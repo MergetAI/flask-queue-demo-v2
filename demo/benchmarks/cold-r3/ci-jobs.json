@@ -1,0 +1,243 @@
+{
+  "requiredCheck": "Flask tests",
+  "method": "Runner seconds sum each job duration. Active seconds count the union of its intervals. Integration counts include merge_group jobs on GitHub and batch jobs on Merget. PR-head CI is outside this measure. Merget fix verification is shown separately.",
+  "github": [
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "78a8af0443c2e57f51ebd7b1ef8a8deb5e8d3e6a",
+      "started_at": "2026-11-30T06:09:56Z",
+      "completed_at": "2026-11-30T06:10:06Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46364407386/job/141666649603"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "7ceaf74a253b2c0c02d58d6a95edce0beac03208",
+      "started_at": "2026-11-30T06:08:32Z",
+      "completed_at": "2026-11-30T06:08:42Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46364255595/job/141666154699"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "614d31239794f0845c585a54d45f5cf266eee7b3",
+      "started_at": "2026-11-30T06:06:48Z",
+      "completed_at": "2026-11-30T06:06:58Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46364061815/job/141665533183"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "08a9aa80b1c20e56cc22896960ed715f778d0000",
+      "started_at": "2026-11-30T06:06:47Z",
+      "completed_at": "2026-11-30T06:06:59Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46364059515/job/141665525200"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "44a8876dfe65972b1a8baff5a5ccf879894f1b15",
+      "started_at": "2026-11-30T06:06:46Z",
+      "completed_at": "2026-11-30T06:06:55Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46364056436/job/141665515614"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "937511b6abfd6912650ba444b740fc247cd970c1",
+      "started_at": "2026-11-30T06:06:21Z",
+      "completed_at": "2026-11-30T06:06:31Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46364011428/job/141665366596"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "552e54a80547d345b3246e7237094f5da9a36328",
+      "started_at": "2026-11-30T06:06:21Z",
+      "completed_at": "2026-11-30T06:06:42Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46364010582/job/141665363579"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "b395e0d4ced4383a499027a1fedc7d1762062433",
+      "started_at": "2026-11-30T06:06:18Z",
+      "completed_at": "2026-11-30T06:06:27Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46364006305/job/141665350136"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "278b0db920f6e5c627f825909a5c01f47c2452f5",
+      "started_at": "2026-11-30T06:06:18Z",
+      "completed_at": "2026-11-30T06:06:27Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46364004595/job/141665344358"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "e8c586cb58268f3e89df039fc943d20c546b5b9a",
+      "started_at": "2026-11-30T06:06:17Z",
+      "completed_at": "2026-11-30T06:06:26Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46364003170/job/141665340269"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "c78f2c3a6334e017a6658836d10017106d442e26",
+      "started_at": "2026-11-30T06:05:43Z",
+      "completed_at": "2026-11-30T06:05:54Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46363938811/job/141665132865"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "a5cc2a5dc417b71a49a26754d6934c2be7b3fce5",
+      "started_at": "2026-11-30T06:05:43Z",
+      "completed_at": "2026-11-30T06:05:54Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46363937778/job/141665129331"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "45a24c4a43c6c427bf93d602181c2cac9666dccb",
+      "started_at": "2026-11-30T06:05:44Z",
+      "completed_at": "2026-11-30T06:05:58Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46363936644/job/141665125693"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "3e982ff3aa512c0b70e8bdeb18d709176cd2470c",
+      "started_at": "2026-11-30T06:05:41Z",
+      "completed_at": "2026-11-30T06:05:55Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46363933047/job/141665114831"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "81f0bf41e260972f47653b31f271ad791d06a791",
+      "started_at": "2026-11-30T06:05:19Z",
+      "completed_at": "2026-11-30T06:05:29Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46363891043/job/141664985964"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "f2aa0025c6fd8a4b0b7fdee52dee73af0da21fef",
+      "started_at": "2026-11-30T06:05:21Z",
+      "completed_at": "2026-11-30T06:05:41Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46363892663/job/141664990545"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "e6bc155e6dc6c5060f39da3c04d4594bcd4d1b60",
+      "started_at": "2026-11-30T06:05:18Z",
+      "completed_at": "2026-11-30T06:05:29Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46363886460/job/141664973201"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "c0b5982376df5e36403c887352fec8c6bdfa19b2",
+      "started_at": "2026-11-30T06:05:17Z",
+      "completed_at": "2026-11-30T06:05:27Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46363884856/job/141664967741"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "017dcbcd3cb5a2bdc5703fac4eb4e06f5d5174c9",
+      "started_at": "2026-11-30T06:05:16Z",
+      "completed_at": "2026-11-30T06:05:28Z",
+      "conclusion": "success",
+      "url": "https://github.com/MergetAI/flask-queue-demo-github/actions/runs/46363883334/job/141664963059"
+    }
+  ],
+  "merget": [
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "93d190cd38e285f93ae19e91ec52722b2cd947b1",
+      "started_at": "2026-11-30T07:15:20Z",
+      "completed_at": "2026-11-30T07:15:32Z",
+      "conclusion": "success"
+    },
+    {
+      "group": "fixVerification",
+      "name": "Flask tests",
+      "head_sha": "693efbf248fb80480f761ef535a30a2c2119f1ed",
+      "started_at": "2026-11-30T07:14:51Z",
+      "completed_at": "2026-11-30T07:15:02Z",
+      "conclusion": "success"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "8b0b62c61a8dbce69244a4b99790f8a185f7835e",
+      "started_at": "2026-11-30T06:35:07Z",
+      "completed_at": "2026-11-30T06:35:21Z",
+      "conclusion": "success"
+    },
+    {
+      "group": "fixVerification",
+      "name": "Flask tests",
+      "head_sha": "c82eebebd3d7751ae48ffee9a10683a636b1c599",
+      "started_at": "2026-11-30T06:34:30Z",
+      "completed_at": "2026-11-30T06:34:41Z",
+      "conclusion": "success"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "8ae0d75e86a9ba2c3ab708707078e8e98369a769",
+      "started_at": "2026-11-30T06:34:16Z",
+      "completed_at": "2026-11-30T06:34:26Z",
+      "conclusion": "success"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "d9fd8bcbe38a48b3a90812fe4b3984172b40950c",
+      "started_at": "2026-11-30T06:32:51Z",
+      "completed_at": "2026-11-30T06:33:02Z",
+      "conclusion": "success"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "3eb612f12433904551e5d40de569a5e6705dacfc",
+      "started_at": "2026-11-30T06:32:03Z",
+      "completed_at": "2026-11-30T06:32:14Z",
+      "conclusion": "success"
+    },
+    {
+      "group": "integration",
+      "name": "Flask tests",
+      "head_sha": "1a965ac7d4adc35ebecfbeb2b4af1aa911329ca2",
+      "started_at": "2026-11-30T06:31:03Z",
+      "completed_at": "2026-11-30T06:31:18Z",
+      "conclusion": "success"
+    }
+  ]
+}

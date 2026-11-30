@@ -1,0 +1,611 @@
+{
+  "flaskBase": "c12a5d874c5a014495eb2db8a73f40037bc813ac",
+  "sharedBenchmarkBase": "10409673d5e16dd735181320b1b795001685ad2d",
+  "medianLinesChanged": 132.5,
+  "pullRequests": [
+    {
+      "openingOrder": 1,
+      "exhibitPR": 1,
+      "nativePR": 41,
+      "capturePR": 1,
+      "originalHead": "c3845df26e9f5d43ba83d3cd1fb38394c6678e5a",
+      "title": "Provide a configuration option to control automatic option responses",
+      "additions": 14,
+      "deletions": 1
+    },
+    {
+      "openingOrder": 2,
+      "exhibitPR": 2,
+      "nativePR": 42,
+      "capturePR": 2,
+      "originalHead": "9d63251f16b34d58fe162bb81bafa394dce22c75",
+      "title": "add SESSION_COOKIE_PARTITIONED config",
+      "additions": 34,
+      "deletions": 0
+    },
+    {
+      "openingOrder": 3,
+      "exhibitPR": 3,
+      "nativePR": 43,
+      "capturePR": 3,
+      "originalHead": "5de5e99aec48c2d16ea8e6fea5bfd73577f2bd1e",
+      "title": "Add encoding parameter to open resource",
+      "additions": 81,
+      "deletions": 52
+    },
+    {
+      "openingOrder": 4,
+      "exhibitPR": 4,
+      "nativePR": 44,
+      "capturePR": 4,
+      "originalHead": "fee185354a90237612813e9dc633f8f0955b3a2c",
+      "title": "fix pyright type errors",
+      "additions": 101,
+      "deletions": 69
+    },
+    {
+      "openingOrder": 5,
+      "exhibitPR": 6,
+      "nativePR": 45,
+      "capturePR": 5,
+      "originalHead": "4f50814b5bd7ed5b766b9918faecd69ce484f7cb",
+      "title": "add config and docs for limits",
+      "additions": 231,
+      "deletions": 33
+    },
+    {
+      "openingOrder": 6,
+      "exhibitPR": 7,
+      "nativePR": 46,
+      "capturePR": 6,
+      "originalHead": "e3743fcc6be015fed517a2e6083c8a62acb4cb15",
+      "title": "fix example and tutorial compatibility and update metadata",
+      "additions": 21,
+      "deletions": 5
+    },
+    {
+      "openingOrder": 7,
+      "exhibitPR": 8,
+      "nativePR": 47,
+      "capturePR": 7,
+      "originalHead": "88868fb89f3752f9deccbb608ad36c040b14a9e5",
+      "title": "update env file precedence",
+      "additions": 90,
+      "deletions": 47
+    },
+    {
+      "openingOrder": 8,
+      "exhibitPR": 9,
+      "nativePR": 48,
+      "capturePR": 8,
+      "originalHead": "c756aab7ea8a4c015cdfc69543eff91a79e47048",
+      "title": "enable secret key rotation",
+      "additions": 155,
+      "deletions": 75
+    },
+    {
+      "openingOrder": 9,
+      "exhibitPR": 10,
+      "nativePR": 49,
+      "capturePR": 9,
+      "originalHead": "06bb33c8fe829599a105045bfbf9eb3b24072ac6",
+      "title": "setting `SERVER_NAME` does not restrict routing for both `subdomain_matching` and `host_matching`",
+      "additions": 98,
+      "deletions": 43
+    },
+    {
+      "openingOrder": 10,
+      "exhibitPR": 11,
+      "nativePR": 50,
+      "capturePR": 10,
+      "originalHead": "2ab85be473b820e78558d726c60a9b2a1b209be9",
+      "title": "support call template_filter without parens",
+      "additions": 410,
+      "deletions": 112
+    },
+    {
+      "openingOrder": 11,
+      "exhibitPR": 12,
+      "nativePR": 51,
+      "capturePR": 11,
+      "originalHead": "565ba29192c22533a24dadb371f906ce3a4ecd69",
+      "title": "push preserved contexts in correct order",
+      "additions": 14,
+      "deletions": 23
+    },
+    {
+      "openingOrder": 12,
+      "exhibitPR": 13,
+      "nativePR": 52,
+      "capturePR": 12,
+      "originalHead": "780d1634ed9ad5a6161559e448b8352c9e662c13",
+      "title": "refactor stream_with_context for async views",
+      "additions": 77,
+      "deletions": 55
+    },
+    {
+      "openingOrder": 13,
+      "exhibitPR": 14,
+      "nativePR": 53,
+      "capturePR": 13,
+      "originalHead": "08110552e210c6f3879c789e3af7463339d55d8d",
+      "title": "merge app and request context",
+      "additions": 804,
+      "deletions": 1025
+    },
+    {
+      "openingOrder": 14,
+      "exhibitPR": 15,
+      "nativePR": 54,
+      "capturePR": 14,
+      "originalHead": "863a1f16f898976263e6a479b2cd895a18115a18",
+      "title": "add `app.query` route decorator",
+      "additions": 14,
+      "deletions": 2
+    },
+    {
+      "openingOrder": 15,
+      "exhibitPR": 16,
+      "nativePR": 55,
+      "capturePR": 15,
+      "originalHead": "696642bec2e1c2eaab7ae78cd5806cc4b053036b",
+      "title": "configure and check `request.trusted_hosts`",
+      "additions": 41,
+      "deletions": 0
+    },
+    {
+      "openingOrder": 16,
+      "exhibitPR": 17,
+      "nativePR": 56,
+      "capturePR": 16,
+      "originalHead": "dd769b01af3407b15f67db4472fda5e0fc307ee9",
+      "title": "document using gevent for async",
+      "additions": 168,
+      "deletions": 142
+    },
+    {
+      "openingOrder": 17,
+      "exhibitPR": 18,
+      "nativePR": 57,
+      "capturePR": 17,
+      "originalHead": "4ba2390940acec60b17577812924d22b68865d5c",
+      "title": "fix provide_automatic_options override",
+      "additions": 108,
+      "deletions": 85
+    },
+    {
+      "openingOrder": 18,
+      "exhibitPR": 19,
+      "nativePR": 58,
+      "capturePR": 18,
+      "originalHead": "3f041e7a5714e4952f72c2647f370fec7a181c1d",
+      "title": "Fix `.partition(\":\")` usage on potential IPv6 addresses",
+      "additions": 23,
+      "deletions": 5
+    },
+    {
+      "openingOrder": 19,
+      "exhibitPR": 20,
+      "nativePR": 59,
+      "capturePR": 19,
+      "originalHead": "b7e39b4a5807ca34a17d3262d7146fdccd391419",
+      "title": "Replace the use of private `monkeypatch` fixture API",
+      "additions": 17,
+      "deletions": 34
+    },
+    {
+      "openingOrder": 20,
+      "exhibitPR": 21,
+      "nativePR": 60,
+      "capturePR": 20,
+      "originalHead": "eef321c70d2c4840beac875986cc7f3a67910e53",
+      "title": "better type checking during deprecation",
+      "additions": 14,
+      "deletions": 13
+    }
+  ],
+  "initialPlan": [
+    {
+      "exhibitPR": 7,
+      "position": 1,
+      "reasons": [
+        {
+          "code": "independent",
+          "message": "Independent changes are suggested first."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 12,
+      "position": 2,
+      "reasons": [
+        {
+          "code": "independent",
+          "message": "Independent changes are suggested first."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 17,
+      "position": 3,
+      "reasons": [
+        {
+          "code": "independent",
+          "message": "Independent changes are suggested first."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 21,
+      "position": 4,
+      "reasons": [
+        {
+          "code": "independent",
+          "message": "Independent changes are suggested first."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 8,
+      "position": 5,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 2 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 1 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 20,
+      "position": 6,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 2 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 1 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 13,
+      "position": 7,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 1 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 15,
+      "position": 8,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 3 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 11,
+      "position": 9,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 5 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 2,
+      "position": 10,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 10 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 3,
+      "position": 11,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 10 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 6,
+      "position": 12,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 10 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 16,
+      "position": 13,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 10 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 1,
+      "position": 14,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 11 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 4,
+      "position": 15,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 11 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 9,
+      "position": 16,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 11 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 10,
+      "position": 17,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 11 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 18,
+      "position": 18,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 11 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 19,
+      "position": 19,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 11 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    },
+    {
+      "exhibitPR": 14,
+      "position": 20,
+      "reasons": [
+        {
+          "code": "smaller_group",
+          "message": "In a group of 14 interacting PRs; smaller groups are suggested first."
+        },
+        {
+          "code": "fewer_interactions",
+          "message": "Interacts with 13 PRs; fewer interactions rank first within this group."
+        },
+        {
+          "code": "age_tiebreak",
+          "message": "GitHub creation time breaks ties, then PR number."
+        }
+      ]
+    }
+  ],
+  "landedBatches": [
+    {
+      "exhibitPRs": [
+        7,
+        12,
+        17,
+        21,
+        8
+      ],
+      "testedCommit": "1a965ac7d4adc35ebecfbeb2b4af1aa911329ca2",
+      "landedAt": "2026-11-30T06:31:55.633449Z"
+    },
+    {
+      "exhibitPRs": [
+        20
+      ],
+      "testedCommit": "3eb612f12433904551e5d40de569a5e6705dacfc",
+      "landedAt": "2026-11-30T06:32:27.853951Z"
+    },
+    {
+      "exhibitPRs": [
+        13,
+        15,
+        11,
+        2,
+        3,
+        6,
+        16,
+        1
+      ],
+      "testedCommit": "d9fd8bcbe38a48b3a90812fe4b3984172b40950c",
+      "landedAt": "2026-11-30T06:33:51.357012Z"
+    },
+    {
+      "exhibitPRs": [
+        4,
+        9
+      ],
+      "testedCommit": "8ae0d75e86a9ba2c3ab708707078e8e98369a769",
+      "landedAt": "2026-11-30T06:34:44.490753Z"
+    },
+    {
+      "exhibitPRs": [
+        10,
+        18,
+        19
+      ],
+      "testedCommit": "8b0b62c61a8dbce69244a4b99790f8a185f7835e",
+      "landedAt": "2026-11-30T06:35:45.343344Z"
+    },
+    {
+      "exhibitPRs": [
+        14
+      ],
+      "testedCommit": "93d190cd38e285f93ae19e91ec52722b2cd947b1",
+      "landedAt": "2026-11-30T07:15:46.279195Z"
+    }
+  ]
+}

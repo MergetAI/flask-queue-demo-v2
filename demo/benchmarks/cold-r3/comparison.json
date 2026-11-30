@@ -1,0 +1,88 @@
+{
+  "run": "Flask 3.0.3 cold run R3",
+  "dateUTC": "2026-11-30",
+  "workload": "workload.json",
+  "method": "Both queues received the same frozen heads in the same opening order. Reductions are (GitHub minus Merget) divided by GitHub. Queue clocks are raw first admission to last landing. All token counts include provider cache reads and failed attempts.",
+  "ci": {
+    "receipt": "ci-jobs.json",
+    "githubIntegration": {
+      "requiredCheck": "Flask tests",
+      "event": "merge_group",
+      "jobs": 19,
+      "conclusions": {
+        "success": 19
+      },
+      "runnerSeconds": 222.0,
+      "activeWallSeconds": 100.0,
+      "source": "ci-jobs.json"
+    },
+    "mergetIntegration": {
+      "jobs": 6,
+      "conclusions": {
+        "success": 6
+      },
+      "runnerSeconds": 73.0,
+      "activeWallSeconds": 73.0
+    },
+    "mergetSeparateFixVerification": {
+      "jobs": 2,
+      "conclusions": {
+        "success": 2
+      },
+      "runnerSeconds": 22.0,
+      "activeWallSeconds": 22.0
+    },
+    "mergetIncludingFixVerification": {
+      "jobs": 8,
+      "conclusions": {
+        "success": 8
+      },
+      "runnerSeconds": 95.0,
+      "activeWallSeconds": 95.0
+    }
+  },
+  "timing": {
+    "receipt": "timing.json",
+    "githubSeconds": 331,
+    "mergetSeconds": 2715.156523,
+    "secondsSubtracted": 0,
+    "rateLimit": "GitHub rate-limited Merget after its first preparation of capture PR 13. Planning was observed unhealthy for 2,093.262 seconds. The exact rate-limit-only duration is unknown."
+  },
+  "tokenComparison": {
+    "receipt": "token-usage.json",
+    "optionalSemanticReview": "off",
+    "layer2Blocking": "evidence",
+    "githubExternalCodex": 697950,
+    "mergetTextualConflictResolution": 42910,
+    "mergetBlockingFindingInvestigations": 2332724,
+    "mergetAllRecorded": 2375634,
+    "textualReductionPercent": 93.85199512859087,
+    "allRecordedRatioToCodex": 3.4037309262841178,
+    "dismissedAlertsByExhibitPR": {
+      "4": 1,
+      "14": 6,
+      "18": 1
+    }
+  },
+  "cleanBuilds": {
+    "github": {
+      "head": "78a8af0443c2e57f51ebd7b1ef8a8deb5e8d3e6a",
+      "ancestorsVerified": 20,
+      "wheel": "flask-3.0.3-py3-none-any.whl",
+      "wheelSha256": "878f1c7a23fba2dd6b017e4b497c7cce89200d2fdde1d65d9332ed80a887d6a1",
+      "fullSuite": "498 passed, 2 skipped in 0.63s",
+      "smoke": "Installed wheel served GET /health with 200 and the expected JSON.",
+      "compileall": "passed"
+    },
+    "merget": {
+      "head": "93d190cd38e285f93ae19e91ec52722b2cd947b1",
+      "ancestorsVerified": 20,
+      "lastGitHubMergedAt": "2026-11-30T07:15:47Z",
+      "wheel": "flask-3.0.3-py3-none-any.whl",
+      "wheelSha256": "1f38ef5273a2c05860223ce29f1ba0eed027bee659deeffca689095c4c53809c",
+      "fullSuite": "498 passed, 2 skipped in 0.57s",
+      "smoke": "Installed wheel served GET /health with 200 and the expected JSON.",
+      "compileall": "passed"
+    }
+  }
+}

@@ -1,0 +1,528 @@
+{
+  "method": "First queue admission to last product landing. Every elapsed second inside those endpoints counts. GitHub final confirmation is also listed for Merget. CI active wall time is the union of required integration job intervals. Runner time sums them. PR head and repair-verification checks fall outside both integration CI totals. Merget verify-* refs are accounted for separately. The full queue clock includes all activity.",
+  "github": {
+    "firstAdmission": "2026-11-30T06:04:55Z",
+    "lastLanding": "2026-11-30T06:10:26Z",
+    "seconds": 331.0,
+    "adjustments": [],
+    "accountingSeconds": {
+      "onlyIntegrationCi": 84.545959,
+      "onlyOperatorRepair": 101.559856,
+      "both": 15.454041,
+      "neither": 129.440144
+    },
+    "accountingNote": "Intervals clipped to queue boundaries. Operator repair includes validation and publication. Neither includes all time outside those two intervals, including PR checks and queue scheduling. No intervals were subtracted."
+  },
+  "merget": {
+    "firstAdmission": "2026-11-30T06:30:31.108827Z",
+    "lastLanding": "2026-11-30T07:15:46.265350Z",
+    "seconds": 2715.156523,
+    "adjustments": [],
+    "lastGitHubMergeConfirmation": "2026-11-30T07:15:47Z",
+    "secondsToGitHubMergeConfirmation": 2715.891173
+  },
+  "planning": {
+    "httpStatus": 403,
+    "sampleAt": "2026-11-30T06:52:39.804288111Z",
+    "retryAfterSecondsAtSample": 1177,
+    "firstUnhealthyPlanningObservation": "2026-11-30T06:37:30.196Z",
+    "firstRecoveredPlanningObservation": "2026-11-30T07:12:23.458Z",
+    "observedPlanningDegradationSeconds": 2093.262,
+    "exactRateLimitOnlySeconds": null,
+    "observedResponse": "repository document unreadable: GitHub rate limited (HTTP 403); retry after Some(1177s)"
+  },
+  "semanticInvestigationRetry": {
+    "capturePR": 13,
+    "exhibitPR": 14,
+    "failedAt": "2026-11-30T06:37:29.705338Z",
+    "retriedAt": "2026-11-30T07:12:20.687352Z",
+    "reason": "GitHub is rate limiting Merget; the run is retried."
+  },
+  "mergetLandings": [
+    {
+      "exhibitPR": 14,
+      "finishedAt": "2026-11-30T07:15:46.262179Z",
+      "commit": "93d190cd38e285f93ae19e91ec52722b2cd947b1"
+    },
+    {
+      "exhibitPR": 19,
+      "finishedAt": "2026-11-30T06:35:45.328497Z",
+      "commit": "8b0b62c61a8dbce69244a4b99790f8a185f7835e"
+    },
+    {
+      "exhibitPR": 18,
+      "finishedAt": "2026-11-30T06:35:45.309567Z",
+      "commit": "99a0271532fc21a82cea81c0f2a12b0a903aa1f0"
+    },
+    {
+      "exhibitPR": 10,
+      "finishedAt": "2026-11-30T06:35:45.290414Z",
+      "commit": "1498504f079d4b72b205f05f5f35776af2c31e03"
+    },
+    {
+      "exhibitPR": 9,
+      "finishedAt": "2026-11-30T06:34:44.473074Z",
+      "commit": "8ae0d75e86a9ba2c3ab708707078e8e98369a769"
+    },
+    {
+      "exhibitPR": 4,
+      "finishedAt": "2026-11-30T06:34:44.451379Z",
+      "commit": "64ad65fc0a9432c1503d6c34c99267ed43e9f3d2"
+    },
+    {
+      "exhibitPR": 1,
+      "finishedAt": "2026-11-30T06:33:51.338657Z",
+      "commit": "d9fd8bcbe38a48b3a90812fe4b3984172b40950c"
+    },
+    {
+      "exhibitPR": 16,
+      "finishedAt": "2026-11-30T06:33:51.317802Z",
+      "commit": "98224ff886166b9d498585fc60782cd485b4e9b8"
+    },
+    {
+      "exhibitPR": 6,
+      "finishedAt": "2026-11-30T06:33:51.296584Z",
+      "commit": "1b5a1575ffcb2886d86128d160793950e5a102e2"
+    },
+    {
+      "exhibitPR": 3,
+      "finishedAt": "2026-11-30T06:33:51.276228Z",
+      "commit": "a110e970297f907d6a2cceb7ce65ee5fcc9c2382"
+    },
+    {
+      "exhibitPR": 2,
+      "finishedAt": "2026-11-30T06:33:51.252180Z",
+      "commit": "a8c3c3bdd926c51dd6cdc2db95b78098c8dfd1d3"
+    },
+    {
+      "exhibitPR": 11,
+      "finishedAt": "2026-11-30T06:33:51.229402Z",
+      "commit": "6d686e42966f95f9a46da3dc7ff48f516773e44e"
+    },
+    {
+      "exhibitPR": 15,
+      "finishedAt": "2026-11-30T06:33:51.163698Z",
+      "commit": "06911284413095ee6de14d0fe3b43047d61785fc"
+    },
+    {
+      "exhibitPR": 13,
+      "finishedAt": "2026-11-30T06:33:51.133558Z",
+      "commit": "00aa99717c81e9452d7e3fb112edf7f9f79745e1"
+    },
+    {
+      "exhibitPR": 20,
+      "finishedAt": "2026-11-30T06:32:27.839359Z",
+      "commit": "3eb612f12433904551e5d40de569a5e6705dacfc"
+    },
+    {
+      "exhibitPR": 8,
+      "finishedAt": "2026-11-30T06:31:55.615926Z",
+      "commit": "1a965ac7d4adc35ebecfbeb2b4af1aa911329ca2"
+    },
+    {
+      "exhibitPR": 21,
+      "finishedAt": "2026-11-30T06:31:55.599824Z",
+      "commit": "af7d0abdc90c9aec51e1d01d11ede1fa1749b0ad"
+    },
+    {
+      "exhibitPR": 17,
+      "finishedAt": "2026-11-30T06:31:55.582205Z",
+      "commit": "8710c463a390068d79d12dfb5af5c256bb71f65b"
+    },
+    {
+      "exhibitPR": 12,
+      "finishedAt": "2026-11-30T06:31:55.565231Z",
+      "commit": "1a1a5ed7b10b0be3f0746ac473aed3c1b9df177c"
+    },
+    {
+      "exhibitPR": 7,
+      "finishedAt": "2026-11-30T06:31:55.548352Z",
+      "commit": "4260461bae3dde6fa84815241c0f856d2d91345f"
+    }
+  ],
+  "githubLandings": [
+    {
+      "nativePR": 41,
+      "landedAt": "2026-11-30T06:05:35Z",
+      "commit": "017dcbcd3cb5a2bdc5703fac4eb4e06f5d5174c9",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:04:55Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:35Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 42,
+      "landedAt": "2026-11-30T06:05:35Z",
+      "commit": "c0b5982376df5e36403c887352fec8c6bdfa19b2",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:04:57Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:35Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 43,
+      "landedAt": "2026-11-30T06:05:35Z",
+      "commit": "e6bc155e6dc6c5060f39da3c04d4594bcd4d1b60",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:04:58Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:35Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 44,
+      "landedAt": "2026-11-30T06:07:11Z",
+      "commit": "fee185354a90237612813e9dc633f8f0955b3a2c",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:00Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:13Z",
+          "reason": "invalid_merge_commit"
+        },
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:29Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:41Z",
+          "reason": "invalid_merge_commit"
+        },
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:52Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:07:12Z",
+          "reason": "already_merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 45,
+      "landedAt": "2026-11-30T06:05:35Z",
+      "commit": "81f0bf41e260972f47653b31f271ad791d06a791",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:01Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:35Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 46,
+      "landedAt": "2026-11-30T06:06:10Z",
+      "commit": "f2aa0025c6fd8a4b0b7fdee52dee73af0da21fef",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:03Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:10Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 47,
+      "landedAt": "2026-11-30T06:06:10Z",
+      "commit": "3e982ff3aa512c0b70e8bdeb18d709176cd2470c",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:04Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:10Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 48,
+      "landedAt": "2026-11-30T06:07:10Z",
+      "commit": "08a9aa80b1c20e56cc22896960ed715f778d0000",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:06Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:36Z",
+          "reason": "invalid_merge_commit"
+        },
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:52Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:07:10Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 49,
+      "landedAt": "2026-11-30T06:06:10Z",
+      "commit": "45a24c4a43c6c427bf93d602181c2cac9666dccb",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:07Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:10Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 50,
+      "landedAt": "2026-11-30T06:06:10Z",
+      "commit": "a5cc2a5dc417b71a49a26754d6934c2be7b3fce5",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:09Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:10Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 51,
+      "landedAt": "2026-11-30T06:06:10Z",
+      "commit": "c78f2c3a6334e017a6658836d10017106d442e26",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:11Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:10Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 52,
+      "landedAt": "2026-11-30T06:10:26Z",
+      "commit": "78a8af0443c2e57f51ebd7b1ef8a8deb5e8d3e6a",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:12Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:11Z",
+          "reason": "invalid_merge_commit"
+        },
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:21Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:07:11Z",
+          "reason": "merge_conflict"
+        },
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:09:36Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:10:25Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 53,
+      "landedAt": "2026-11-30T06:06:39Z",
+      "commit": "e8c586cb58268f3e89df039fc943d20c546b5b9a",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:14Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:39Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 54,
+      "landedAt": "2026-11-30T06:06:39Z",
+      "commit": "278b0db920f6e5c627f825909a5c01f47c2452f5",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:15Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:39Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 55,
+      "landedAt": "2026-11-30T06:09:02Z",
+      "commit": "7ceaf74a253b2c0c02d58d6a95edce0beac03208",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:17Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:39Z",
+          "reason": "merge_conflict"
+        },
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:08:11Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:09:02Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 56,
+      "landedAt": "2026-11-30T06:06:39Z",
+      "commit": "b395e0d4ced4383a499027a1fedc7d1762062433",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:18Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:39Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 57,
+      "landedAt": "2026-11-30T06:07:10Z",
+      "commit": "614d31239794f0845c585a54d45f5cf266eee7b3",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:20Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:15Z",
+          "reason": "invalid_merge_commit"
+        },
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:06:30Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:07:10Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 58,
+      "landedAt": "2026-11-30T06:07:10Z",
+      "commit": "552e54a80547d345b3246e7237094f5da9a36328",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:21Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:07:10Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 59,
+      "landedAt": "2026-11-30T06:07:10Z",
+      "commit": "937511b6abfd6912650ba444b740fc247cd970c1",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:23Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:07:10Z",
+          "reason": "merged"
+        }
+      ]
+    },
+    {
+      "nativePR": 60,
+      "landedAt": "2026-11-30T06:07:10Z",
+      "commit": "44a8876dfe65972b1a8baff5a5ccf879894f1b15",
+      "events": [
+        {
+          "__typename": "AddedToMergeQueueEvent",
+          "createdAt": "2026-11-30T06:05:24Z"
+        },
+        {
+          "__typename": "RemovedFromMergeQueueEvent",
+          "createdAt": "2026-11-30T06:07:10Z",
+          "reason": "merged"
+        }
+      ]
+    }
+  ]
+}
