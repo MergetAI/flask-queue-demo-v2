@@ -17,7 +17,6 @@ Both queues landed all 20 original Flask changes. Merget tested compatible PRs t
 | Active integration CI | 100 s | 73 s | 27.0% less |
 | Textual conflict-fix tokens | 697,950 | 42,910 | 93.9% fewer |
 | Tokens investigating blocking semantic findings | No such stage | 2,332,724 | — |
-| All recorded model tokens | 697,950 | 2,375,634 | 3.40× as many |
 | First queue admission to last landing | 5 min 31 s | 45 min 15 s | Raw wall time |
 
 **CI.** Both queues ran the same required Flask tests on the same starting commits. Runner time sums each job’s duration. Active time counts overlapping intervals once. Each reduction divides the difference by the GitHub value, for example (222 − 73) ÷ 222 = 67.1%. Both integration totals omit PR-head CI. Two additional Merget fix-verification jobs used 22 runner-seconds, bringing all Merget queue-branch checks to 95 runner-seconds.
